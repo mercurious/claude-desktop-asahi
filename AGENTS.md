@@ -8,7 +8,8 @@ PR and doc in this repo uses this repo's identity only.
 
 **Lane: `mercurious` (pseudonymous).** This repo is `mercurious/claude-desktop-asahi` (public).
 
-- Commit as `mercurious <dutch.money@gmail.com>`. That is already this repo's `user.email`.
+- Commit as `mercurious <96538+mercurious@users.noreply.github.com>`. That is already this
+  repo's `user.email`.
 - Keep the maintainer's real name, institution and other accounts out of everything here:
   code, docs, commit messages, issues and PRs. Nothing in this repo may link this identity to
   the other one.

@@ -1,10 +1,15 @@
-# claude-desktop-asahi (updater only)
+# claude-desktop-asahi (retired)
 
 > [!IMPORTANT]
->  Use this tool to update Claude Code Desktop on Asahi Linux until an official update path arrives.<br>
->  `claude-desktop-update`<br>
->  **All other features and uses retired.**
-> 
+> **Retired and archived (2026-12-17).** The reference box has moved to the third-party DNF repo
+> ([below](#alternative-the-third-party-dnf-repo)), which tracks Anthropic's releases within about
+> a day (`claude-desktop-unofficial-19.28495.1`, built 2026-12-16), and its user-local install has
+> been removed. Anthropic still ships no update path for Fedora: the
+> [official Linux docs](https://code.claude.com/docs/en/desktop-linux) cover Debian and Ubuntu
+> only, and the app still logs `in-app updater off (updates via apt)`. The tools are left as they
+> were for two cases the DNF repo doesn't cover: running Anthropic's unmodified files, and rolling
+> back to a pre-1.44121 build. Nobody maintains them, so if a feed or bundle change breaks them,
+> they stay broken.
 
 Tools for running and updating **Claude Desktop for Linux (beta)** on **aarch64 / Apple Silicon
 (Asahi Linux)** — a user-local install on Fedora, where the Linux beta has no update path of its own.
